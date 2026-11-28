@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="de" data-design="glas" data-look="hell">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#dfe6f5" id="theme-farbe">
+<title>Klaviernoten Probe</title>
+<meta name="description" content="Kurzer Test: Mikrofon, Aufnahme und Tonerkennung auf diesem Gerät. Nichts wird hochgeladen.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script>(function(){var w=null;try{w=localStorage.getItem('klaviernoten-probe-look');}catch(e){}if(w!=='hell'&&w!=='dunkel'){w=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dunkel':'hell';}document.documentElement.setAttribute('data-look',w);})();</script>
+<style>
+:root[data-design="glas"]{--page:#16131c;--surface:#1e1a269e;--raise:#261f2ec7;--surface-2:#ffffff12;--surface-3:#ffffff1f;--ink:#f8f4ef;--ink-2:#ebe5dd;--ink-3:#d9d1c8;--page-ink:#f8f4ef;--page-ink-2:#ebe5dd;--line:#ffffff26;--line-strong:#ffffff40;--pill:#f8f4ef;--pill-ink:#16131c;--accent:#f2743a;--accent-soft:#f2743a2e;--good:#4ddba0;--bad:#ff8d9a;--bad-soft:#ff8d9a29;--warn:#f6c453;--s1:#5a9cf0;--shadow-card:0 1px 0 rgba(255,255,255,.14) inset,0 24px 48px -28px rgba(0,0,0,.65);--f-display:"Bricolage Grotesque","Geist",system-ui,sans-serif;--f-sans:"Geist","Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--f-mono:"Geist Mono","JetBrains Mono",ui-monospace,Menlo,monospace;--r-card:26px;--r-sm:14px;--r-pill:999px;--pad:16px;--karte-gap:12px;--field:#ffffff17;--dauer-tipp:150ms;--fokus:var(--ink);--gewicht-bedienung:500;--good-text:var(--good);--bad-text:var(--bad);--warn-text:var(--warn);--glas-foto:radial-gradient(52% 38% at 80% 16%,#9a93d68c 0%,#6f78d440 38%,transparent 70%),radial-gradient(60% 50% at 8% 92%,#6b4a9a73 0%,transparent 72%),radial-gradient(42% 32% at 48% 58%,#2d6a8a45 0%,transparent 70%),linear-gradient(172deg,#1a2240 0%,#2d2646 38%,#4a3350 62%,#1c1620 100%);--glas-blur:22px;color-scheme:dark}
+:root[data-design="glas"][data-look="hell"]{--page:#dfe5f0;--surface:#ffffffa6;--raise:#ffffffd1;--surface-2:#17161c0d;--surface-3:#17161c17;--ink:#17161c;--ink-2:#3d3b46;--ink-3:#54525e;--page-ink:#17161c;--page-ink-2:#3d3b46;--line:#17161c1f;--line-strong:#17161c38;--pill:#17161c;--pill-ink:#ffffff;--accent:#ba4c19;--accent-soft:#c4501a1f;--good:#0a7d47;--bad:#cf3350;--bad-soft:#cf33501f;--warn:#8a5800;--s1:#2a78d6;--shadow-card:0 1px 0 rgba(255,255,255,.7) inset,0 22px 40px -28px rgba(40,50,90,.38);--field:#ffffffb3;--good-text:color-mix(in srgb,var(--good) 75%,var(--ink));--bad-text:color-mix(in srgb,var(--bad) 75%,var(--ink));--warn-text:color-mix(in srgb,var(--warn) 75%,var(--ink));--glas-foto:radial-gradient(52% 40% at 82% 14%,#f4eee2b3 0%,#e4dcf066 40%,transparent 72%),radial-gradient(58% 46% at 6% 90%,#d8c2e87a 0%,transparent 72%),radial-gradient(44% 34% at 46% 56%,#bfe0f070 0%,transparent 70%),linear-gradient(172deg,#bcc9e6 0%,#d2d2ea 40%,#e9d6e0 66%,#aebbd9 100%);color-scheme:light}
+@media (min-width:720px){
+  :root[data-design="glas"]{--r-card:28px;--pad:24px;--karte-gap:14px}
+}
+[hidden]{display:none !important}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--f-sans);font-size:16px;line-height:1.5;min-height:100vh;overflow-x:hidden}
+:root[data-design="glas"] body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--glas-foto, none),var(--page);background-size:cover;background-position:center}
+h1,h2,h3{font-family:var(--f-display,var(--f-sans));margin:0;line-height:1.2}
+h1{font-size:clamp(26px,5vw,36px);letter-spacing:-.01em}
+h2{font-size:20px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+h3{font-size:16px;margin:18px 0 6px}
+p{margin:.4em 0}
+.huelle{max-width:1100px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.kopf{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;justify-content:space-between;padding:8px 0 16px;color:var(--page-ink)}
+.unter{color:var(--page-ink-2);margin:4px 0 0;max-width:46ch}
+.kopf-schalter{display:flex;flex-wrap:wrap;gap:8px}
+.karte{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow-card);padding:var(--pad);margin:0 0 var(--karte-gap,12px);min-width:0}
+:root[data-design="glas"] .karte{-webkit-backdrop-filter:blur(var(--glas-blur,22px)) saturate(1.25);backdrop-filter:blur(var(--glas-blur,22px)) saturate(1.25)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root[data-design="glas"] .karte{background:var(--raise)}
+}
+.nr{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:var(--r-pill);background:var(--pill);color:var(--pill-ink);font-size:14px;font-weight:600}
+.zeile{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.hinweis{color:var(--ink-3);font-size:14px}
+.kurz{color:var(--ink-2);margin:0 0 6px}
+.zeit{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.knopf{appearance:none;min-height:44px;padding:0 20px;border:1px solid transparent;border-radius:var(--r-pill);background:var(--pill);color:var(--pill-ink);font:inherit;font-weight:var(--gewicht-bedienung,500);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center;transition:transform var(--dauer-tipp,150ms),opacity var(--dauer-tipp,150ms)}
+.knopf.leise{background:var(--surface-2);color:var(--ink);border-color:var(--line-strong)}
+.knopf:hover:not([disabled]){transform:translateY(-1px)}
+.knopf[disabled]{opacity:.45;cursor:not-allowed}
+.knopf:focus-visible,.wahl button:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.wahl{display:inline-flex;border:1px solid var(--line-strong);border-radius:var(--r-pill);padding:3px;background:var(--surface-2);gap:2px}
+.wahl button{appearance:none;border:0;background:transparent;color:var(--ink-2);font:inherit;font-size:14px;min-height:36px;padding:0 14px;border-radius:var(--r-pill);cursor:pointer;font-weight:var(--gewicht-bedienung,500)}
+.wahl button[aria-checked="true"],.wahl button[aria-selected="true"]{background:var(--pill);color:var(--pill-ink)}
+.kopf .wahl{background:var(--surface);border-color:var(--line-strong)}
+.aufnahme{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--r-sm);background:var(--accent-soft);margin:10px 0}
+.punkt{width:12px;height:12px;border-radius:50%;background:var(--accent);animation:puls 1.1s infinite}
+@keyframes puls{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){
+  .punkt{animation:none}
+  .knopf{transition:none}
+}
+.pegel{flex:1 1 120px;height:8px;border-radius:4px;background:var(--surface-3);overflow:hidden;min-width:80px}
+.pegel span{display:block;height:100%;width:0;background:var(--accent)}
+.fortschritt{margin-top:12px}
+.balken{height:10px;border-radius:5px;background:var(--surface-3);overflow:hidden}
+.balken span{display:block;height:100%;width:0;background:var(--accent);border-radius:5px;transition:width .3s}
+.fortschritt-text{display:flex;justify-content:space-between;gap:12px;margin-top:6px;color:var(--ink-2);font-size:14px}
+.meldung{margin:12px 0 0;padding:10px 14px;border-radius:var(--r-sm);background:var(--bad-soft);color:var(--bad-text,var(--ink))}
+.meldung .technik{display:block;margin-top:6px;font-size:.8em;opacity:.75;word-break:break-word}
+.feld{display:flex;flex-direction:column;gap:4px;min-width:0}
+.feld>span:first-child{font-size:14px;color:var(--ink-2)}
+.walze{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--field);overflow:hidden;touch-action:pan-y}
+.walze canvas{display:block;touch-action:pan-y}
+.hilfe{padding-top:4px;max-width:78ch}
+.hilfe ul{margin:.4em 0;padding-left:1.2em}
+.hilfe li{margin:.3em 0}
+.hilfe a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.hilfe a:hover{text-decoration-thickness:2px}
+.hilfe a:focus-visible{outline:2px solid var(--fokus,var(--accent));outline-offset:2px;border-radius:2px}
+@media (min-width:720px){
+  .huelle{padding-top:24px}
+  .karte{padding:var(--pad)}
+}
+.werte{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);gap:4px 12px;margin:10px 0;font-size:15px}
+.werte dt{color:var(--ink-2)}
+.werte dd{margin:0;min-width:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+@media (max-width:420px){
+  .werte{grid-template-columns:minmax(0,9.5em) minmax(0,1fr);font-size:14px}
+}
+.gut{color:var(--good-text,var(--ink))}
+.schlecht{color:var(--bad-text,var(--ink))}
+.achtung{color:var(--warn-text,var(--ink))}
+.ton-feld{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:12px 14px;border-radius:var(--r-sm);background:var(--field);border:1px solid var(--line);margin:10px 0;min-height:76px}
+.ton{font-family:var(--f-display,var(--f-sans));font-size:44px;font-weight:600;line-height:1.1;min-width:2.2em}
+.ton-neben{color:var(--ink-2);font-variant-numeric:tabular-nums}
+.verlauf{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;min-height:32px;padding:0;list-style:none}
+.verlauf li{padding:3px 10px;border-radius:var(--r-pill);background:var(--surface-2);border:1px solid var(--line);font-size:14px}
+.pegel-zeile{display:flex;align-items:center;gap:10px;margin:10px 0}
+.pegel-zeile .pegel{height:12px;border-radius:6px}
+.pegel-zeile .zeit{min-width:5.2em;text-align:right;font-size:14px}
+audio{width:100%;margin:8px 0;min-height:44px}
+.walze{margin:10px 0}
+.ergebnis-text{width:100%;min-height:240px;padding:12px;border-radius:var(--r-sm);border:1px solid var(--line-strong);background:var(--field);color:var(--ink);font:13px/1.45 var(--f-mono,ui-monospace,Menlo,monospace);resize:vertical;white-space:pre;overflow:auto}
+.ergebnis-text:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.fuss{color:var(--page-ink-2);font-size:14px;padding:8px 4px 0;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+.fuss a,.karte a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.schritte{margin:.4em 0;padding-left:1.3em}
+.schritte li{margin:.25em 0}
+.lizenztext{white-space:pre-wrap;font:12px/1.45 var(--f-mono,ui-monospace,Menlo,monospace);background:var(--field);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;overflow:auto;max-height:320px}
+.wahl button{min-height:44px}
+.fuss a{display:inline-flex;align-items:center;min-height:44px}
+.fuss span{display:inline-flex;align-items:center;min-height:44px}
+a.knopf{text-decoration:none}
+.meldung .technik{opacity:1}
+#erkennung-status:empty{display:none}
+</style>
+</head>
+<body>
+<div class="huelle">
+  <header class="kopf">
+    <div class="kopf-titel">
+      <h1>Klaviernoten Probe</h1>
+      <p class="unter">Kurzer Test für dein Handy: Mikrofon, Aufnahme und Erkennung. Alles rechnet auf diesem Gerät, nichts wird hochgeladen.</p>
+    </div>
+    <div class="kopf-schalter" role="group" aria-label="Darstellung">
+      <div class="wahl" role="radiogroup" aria-label="Ansicht hell oder dunkel" id="wahl-look">
+        <button type="button" role="radio" data-wert="hell" aria-checked="true">Hell</button>
+        <button type="button" role="radio" data-wert="dunkel" aria-checked="false">Dunkel</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="karte" aria-labelledby="h-so">
+      <h2 id="h-so">So geht der Test</h2>
+      <ol class="schritte">
+        <li>Handy aufs Klavier oder daneben legen, am besten im WLAN.</li>
+        <li>Die Schritte 2 bis 4 der Reihe nach antippen.</li>
+        <li>Ganz unten auf „Ergebnis kopieren“ tippen und den Text dort einfügen, wo du nach dem Ergebnis gefragt wurdest.</li>
+      </ol>
+    </section>
+
+    <section class="karte" aria-labelledby="h-geraet">
+      <h2 id="h-geraet"><span class="nr">1</span> Gerät</h2>
+      <dl class="werte" id="geraet-werte"></dl>
+    </section>
+
+    <section class="karte" aria-labelledby="h-mikro">
+      <h2 id="h-mikro"><span class="nr">2</span> Mikrofon</h2>
+      <p class="kurz">Einschalten, dann einzelne Töne spielen: erst leise, dann laut, tief und hoch. Die Anzeige nennt den Ton, den das Handy hört.</p>
+      <div class="zeile">
+        <button type="button" class="knopf" id="mikro-an">Mikrofon einschalten</button>
+        <button type="button" class="knopf leise" id="mikro-aus" hidden>Mikrofon ausschalten</button>
+      </div>
+      <p class="meldung" id="mikro-meldung" role="alert" hidden></p>
+      <div id="mikro-bereich" hidden>
+        <div class="pegel-zeile"><span class="pegel" aria-hidden="true"><span id="live-pegel"></span></span><span class="zeit" id="live-db">–</span></div>
+        <div class="ton-feld" aria-live="off">
+          <span class="ton" id="live-ton">–</span>
+          <span class="ton-neben" id="live-neben">noch kein Ton</span>
+        </div>
+        <p class="hinweis">Zuletzt gehört:</p>
+        <ul class="verlauf" id="live-verlauf" aria-label="Zuletzt gehörte Töne"></ul>
+        <dl class="werte" id="mikro-werte"></dl>
+        <p class="hinweis">Die Live-Anzeige ist eine einfache Erkennung für einzelne Töne. Akkorde erkennt erst Schritt 4. Bei den tiefsten und den höchsten Tasten kann sie sich um eine Oktave irren.</p>
+      </div>
+    </section>
+
+    <section class="karte" aria-labelledby="h-aufnahme">
+      <h2 id="h-aufnahme"><span class="nr">3</span> Aufnahme</h2>
+      <p class="kurz">Zehn Sekunden aufnehmen und dabei ein paar Takte spielen, gern mit Akkorden. Die Aufnahme endet von selbst.</p>
+      <div class="zeile">
+        <button type="button" class="knopf" id="aufnahme-start">10&#8239;Sekunden aufnehmen</button>
+      </div>
+      <div class="aufnahme" id="aufnahme-zeile" hidden>
+        <span class="punkt" aria-hidden="true"></span>
+        <span id="aufnahme-zeit" class="zeit">0:00</span>
+        <span class="pegel" aria-hidden="true"><span id="aufnahme-pegel"></span></span>
+        <button type="button" class="knopf" id="aufnahme-stopp">Aufnahme beenden</button>
+      </div>
+      <p class="meldung" id="aufnahme-meldung" role="alert" hidden></p>
+      <div id="aufnahme-bereich" hidden>
+        <audio controls id="aufnahme-ton" aria-label="Aufnahme anhören"></audio>
+        <dl class="werte" id="aufnahme-werte"></dl>
+      </div>
+    </section>
+
+    <section class="karte" aria-labelledby="h-erkennung">
+      <h2 id="h-erkennung"><span class="nr">4</span> Erkennung</h2>
+      <p class="kurz">Das Handy rechnet die Aufnahme in Noten um. Beim ersten Mal lädt es einmal das Modell (etwa 67&#8239;MB), am besten im WLAN. Bildschirm dabei anlassen.</p>
+      <div class="zeile">
+        <button type="button" class="knopf" id="erkennen-aufnahme" disabled>Meine Aufnahme erkennen</button>
+        <button type="button" class="knopf leise" id="erkennen-beispiel">Beispiel erkennen (30&#8239;Sekunden Klavier)</button>
+        <button type="button" class="knopf leise" id="erkennen-abbruch" hidden>Abbrechen</button>
+      </div>
+      <div class="fortschritt" id="fortschritt" hidden>
+        <div class="balken" role="progressbar" aria-label="Fortschritt der Erkennung" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="balken"><span id="balken-fuellung"></span></div>
+        <div class="fortschritt-text"><span id="fortschritt-text" aria-live="polite"></span><span class="zeit" id="fortschritt-zeit"></span></div>
+      </div>
+      <p class="meldung" id="erkennung-meldung" role="alert" hidden></p>
+      <p class="hinweis" id="erkennung-status" role="status"></p>
+      <div class="zeile" id="mehrkern-zeile" hidden>
+        <button type="button" class="knopf leise" id="mehrkern">Mit mehreren Kernen rechnen (Versuch)</button>
+        <span class="hinweis" id="mehrkern-info"></span>
+      </div>
+      <div id="erkennung-bereich" hidden>
+        <h3 id="erkennung-titel">Ergebnis</h3>
+        <dl class="werte" id="erkennung-werte"></dl>
+        <div class="walze"><canvas id="walze" height="200" role="img" aria-label="Erkannte Noten nach Zeit und Tonhöhe"></canvas></div>
+        <p class="hinweis" id="erkennung-noten"></p>
+      </div>
+    </section>
+
+    <section class="karte" aria-labelledby="h-ergebnis">
+      <h2 id="h-ergebnis"><span class="nr">5</span> Ergebnis</h2>
+      <p class="kurz">Alle Messwerte als Text. Kopieren und dort einfügen, wo du nach dem Ergebnis gefragt wurdest.</p>
+      <textarea class="ergebnis-text" id="ergebnis-text" readonly aria-label="Messwerte als Text" spellcheck="false"></textarea>
+      <div class="zeile">
+        <button type="button" class="knopf" id="kopieren">Ergebnis kopieren</button>
+        <button type="button" class="knopf leise" id="teilen" hidden>Teilen</button>
+        <span class="hinweis" id="kopieren-info" role="status"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <span>Probe 0.2 · Stand 28.11.2026</span>
+    <a href="lizenzen.html">Bausteine und Lizenzen</a>
+  </footer>
+</div>
+<script src="js/kn-ablage.js"></script>
+<script src="js/kn-audio.js"></script>
+<script src="js/probe.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+ "haupt": {
+  "datei": "transkun.onnx",
+  "sha256": "6d6960ecbce5c3d51051ebc1ebdeec4d3018ea6cfd360fb1ae96359aa7a075a3",
+  "bytes": 53391226,
+  "stuecke": [
+   {
+    "datei": "transkun.onnx.part0.wasm",
+    "sha256": "8dcfbc7405aafff02f50e2b89f37140bfcd71a0bd60a8b2fbf39008737c1b1f5",
+    "bytes": 14680064
+   },
+   {
+    "datei": "transkun.onnx.part1.wasm",
+    "sha256": "8f0b4dffecbab376b0e22b9fc48b9207405cd3d89bcb744a5d98c5655c8ecf13",
+    "bytes": 14680064
+   },
+   {
+    "datei": "transkun.onnx.part2.wasm",
+    "sha256": "c0490ca18853a7ea1b4c52ef73872acb848c69728ca85979d30778fdd2652338",
+    "bytes": 14680064
+   },
+   {
+    "datei": "transkun.onnx.part3.wasm",
+    "sha256": "1351a1fdd1a367b4f0904ed78abb2a2c7416a3d5ad9b21feaf5027b0bfb8823f",
+    "bytes": 9351034
+   }
+  ]
+ },
+ "koepfe": {
+  "datei": "transkun-heads.onnx.wasm",
+  "sha256": "f609f53fbb4df0a2165f941aff1d5a1c1063ba40aaa699365448dca5d9f3544d",
+  "bytes": 3422740
+ },
+ "f2m": {
+  "datei": "freq2mels.f32.wasm",
+  "sha256": "449f2a5269cde41f6705cfde7157240ce7c8930f20b50909d57e633395bbf0f4",
+  "bytes": 1876884
+ },
+ "fenster": {
+  "datei": "windows.f32.wasm",
+  "sha256": "b059ebf1e5550a8186b120ddf3f068dd9075e72338051bcd0349c1f436ddb14f",
+  "bytes": 98304
+ },
+ "params": {
+  "datei": "params.json",
+  "sha256": "4d52da9e78782329be6119a68fe4f0a2f98561d2874782e2bb17426620aed065",
+  "bytes": 237
+ },
+ "ortwasm": {
+  "datei": "ort-wasm-simd-threaded.wasm",
+  "sha256": "207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea",
+  "bytes": 11246032
+ },
+ "beispiel": {
+  "datei": "beispiel.mp3",
+  "sha256": "0cffb215fc00eb8bb82833f57e1f7189ca4fb60c5b4cccbc602bf8f337903bf0",
+  "bytes": 240579
+ }
+}
